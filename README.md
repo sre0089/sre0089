@@ -1,21 +1,19 @@
-<pre>
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                                                                              │
-<img src="./banner.svg" width="572" height="165" alt="SARTHAK — rolling pixel capsule on a waveform">
-│   sarthak@arch:~$ whoami                                                     │
-│   Sarthak Engala · UT Austin                                                 │
-│   <a href="mailto:sarthakengala@utexas.edu">sarthakengala@utexas.edu</a>                                                   │
-│                                                                              │
-│   sarthak@arch:~$ tree interests                                             │
-│   interests                                                                  │
-│   ├── systems programming                                                    │
-│   ├── machine learning                                                       │
-│   └── high-performance computing                                             │
-│                                                                              │
-│   sarthak@arch:~$ <img src="./cursor.svg" width="8" height="14" alt="▮">                                                          │
-│                                                                              │
-└──────────────────────────────────────────────────────────────────────────────┘
-</pre>
+<table><tr><td>
+<samp><br>
+<img src="./wordmark.svg" width="572" height="165" alt="SARTHAK — rolling pixel capsule on a waveform"><br>
+&nbsp;&nbsp;&nbsp;&nbsp;sarthak@arch:~$ whoami<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Sarthak Engala · UT Austin<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:sarthakengala@utexas.edu">sarthakengala@utexas.edu</a><br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;sarthak@arch:~$ tree interests<br>
+&nbsp;&nbsp;&nbsp;&nbsp;interests<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── systems programming<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── machine learning<br>
+&nbsp;&nbsp;&nbsp;&nbsp;└── high-performance computing<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;sarthak@arch:~$ <img src="./cursor.svg" width="8" height="14" alt="▮"><br>
+&nbsp;</samp>
+</td></tr></table>
 
 ### ~/projects  ────────────────────────
 
