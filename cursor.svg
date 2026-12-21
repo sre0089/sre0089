@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8" height="14" viewBox="0 0 8 14">
+  <style>
+    rect { fill: #343b43; }
+    @media (prefers-color-scheme: dark) { rect { fill: #d1d7de; } }
+    @media (prefers-reduced-motion: no-preference) {
+      rect { animation: blink 1.2s step-end infinite; }
+    }
+    @keyframes blink { 55% { opacity: 0; } }
+  </style>
+  <rect y="1" width="8" height="13"/>
+</svg>
