@@ -1,7 +1,7 @@
 <pre>
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                                                                              │
-<img src="./wave.svg" width="572" height="165" alt="SARTHAK — rolling pixel capsule on a waveform">
+<img src="./banner.svg" width="572" height="165" alt="SARTHAK — rolling pixel capsule on a waveform">
 │   sarthak@arch:~$ whoami                                                     │
 │   Sarthak Engala · UT Austin                                                 │
 │   <a href="mailto:sarthakengala@utexas.edu">sarthakengala@utexas.edu</a>                                                   │
