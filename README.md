@@ -1,4 +1,4 @@
-<table><tr><td>
+<table><tr><td width="2000">
 <samp><br>
 <img src="./wordmark.svg" width="572" height="165" alt="SARTHAK — rolling pixel capsule on a waveform"><br>
 &nbsp;&nbsp;&nbsp;&nbsp;sarthak@arch:~$ whoami<br>
