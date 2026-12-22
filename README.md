@@ -24,6 +24,8 @@
 
 ### ~/research  ────────────────────────
 
-- **Pacific Symposium on Biocomputing 2026** · [BioLM-NET](https://psb.stanford.edu/psb-online/proceedings/psb26/rifat.pdf) · Predicting disease using gene data and biological networks
-- **IEEE MIT URTC 2023** · [Environmental monitoring](https://doi.org/10.1109/URTC60662.2023.10534927) · Classifying environmental quality from air and water measurements
-- **bioRxiv preprint 2026** · [scAURA](https://doi.org/10.64898/2026.01.25.701579) · Grouping cells by gene expression patterns
+<table>
+  <tr><td><a href="https://psb.stanford.edu/psb-online/proceedings/psb26/rifat.pdf">BioLM-NET</a></td><td><strong title="Pacific Symposium on Biocomputing">PSB&nbsp;2026</strong></td><td>Predicting disease using gene data and biological networks</td></tr>
+  <tr><td><a href="https://doi.org/10.64898/2026.01.25.701579">scAURA</a></td><td><strong title="Preprint">bioRxiv&nbsp;2026</strong></td><td>Grouping cells by gene expression patterns</td></tr>
+  <tr><td><a href="https://doi.org/10.1109/URTC60662.2023.10534927">Environmental monitoring</a></td><td><strong title="IEEE MIT URTC 2023 · DOI registered in 2024">IEEE&nbsp;2024</strong></td><td>Classifying environmental quality from air and water measurements</td></tr>
+</table>
